@@ -1,2 +1,2 @@
 # DEMO
-Sam demo repo
+Sam demo repository
